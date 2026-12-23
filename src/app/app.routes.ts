@@ -1,15 +1,15 @@
 import { Routes } from '@angular/router';
-import { HomeComponent } from './home/home.component';
-import { AboutUsComponent } from './about-us/about-us.component';
-import { ContactUsComponent } from './contact-us/contact-us.component';
-import { RecruitmentComponent } from './recruitment/recruitment.component';
-import { ServicesComponent } from './services/services.component';
+import { LandingComponent } from './landing/landing.component';
+import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.component';
+import { TermsOfServiceComponent } from './terms-of-service/terms-of-service.component';
 
 export const routes: Routes = [
-    { path: '', component: HomeComponent },
-    { path: 'about-us', component: AboutUsComponent },
-    { path: 'contact-us', component: ContactUsComponent },
-    { path: 'recruitment', component: RecruitmentComponent },
-    { path: 'services', component: ServicesComponent },
+    { path: '', component: LandingComponent },
+    { path: 'about-us', component: LandingComponent },
+    { path: 'contact-us', component: LandingComponent },
+    { path: 'recruitment', component: LandingComponent },
+    { path: 'services', component: LandingComponent },
+    { path: 'privacy-policy', component: PrivacyPolicyComponent, title: 'Privacy Policy | Intellect ISolutions' },
+    { path: 'terms-of-service', component: TermsOfServiceComponent, title: 'Terms of Service | Intellect ISolutions' },
     { path: '**', redirectTo: '', pathMatch: 'full' }
 ];

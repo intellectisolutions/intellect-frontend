@@ -1,0 +1,32 @@
+@import '../colors.scss';
+
+/* Shared by the privacy policy and terms of service pages */
+.legal-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 48px 20px 64px;
+    line-height: 1.65;
+
+    h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 1.25;
+        color: $dark-blue;
+    }
+
+    h2 {
+        margin: 32px 0 10px;
+        font-size: 20px;
+        font-weight: 700;
+        color: $dark-blue;
+    }
+
+    li {
+        margin-bottom: 6px;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}

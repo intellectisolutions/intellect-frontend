@@ -85,6 +85,26 @@
     font-size: 14px;
     color: #bdc3c7;
     padding: 0 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+}
+
+.legal-links {
+    display: flex;
+    gap: 20px;
+}
+
+.legal-links a {
+    color: #bdc3c7;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.legal-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
 }
 
 .contact-icon {
